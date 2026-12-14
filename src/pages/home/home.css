@@ -1,0 +1,48 @@
+.background {
+    left: 0;
+    filter: blur(5px);
+    position: fixed;
+    z-index: -1;
+}
+
+.home-page-content{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+    top: 20vh;
+}
+
+
+.home-page-title{
+    width: 46%;
+}
+
+.home-page-title h1{
+    font-size: 6rem;
+}
+
+.home-page-title h2{
+    font-size: 2.75rem;
+}
+
+.home-page-title h4{
+    font-size: 1.25rem;
+    font-weight: normal;
+}
+
+.home-page-logo{
+    width: 46%;
+    display: flex;
+    z-index: 1;
+}
+.home-page hr{
+    width: 18vw;
+    border: none;
+    border-top:1px solid white;
+    margin: 49px auto;  
+}
+
+.home-page-btn-account{
+    margin-top: 24px;
+}
