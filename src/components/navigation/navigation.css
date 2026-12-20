@@ -1,0 +1,30 @@
+.navigation-panel{
+    background-color: #EFE2D3;
+    width: 100vw;
+    height: 13vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px 0 16px;
+    box-sizing: border-box;
+}
+.navigation-panel .logo{
+    width: auto;
+    display: flex;
+    flex-direction: row;
+        justify-content: space-around;
+    align-items: center;
+    gap: 16px;
+}
+
+.navigation-panel .logo h3{
+    color: #6A4633;
+    font-size: 2.75rem;
+    font-weight: normal;
+    font-style: normal;
+}
+
+.navigation-panel .personal-account{
+width: auto;
+}

@@ -11,9 +11,12 @@
   },
   "dependencies": {
     "@fontsource/gentium-book-plus": "^5.3.1",
+    "konva": "^10.14.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.7"
+    "react-konva": "^19.3.2",
+    "react-router-dom": "^7.18.7",
+    "use-image": "^1.1.4"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",

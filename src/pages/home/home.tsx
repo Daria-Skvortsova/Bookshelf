@@ -1,7 +1,9 @@
 import '../home/home.css'
 import Button from '../../components/button/button' 
+import { useNavigate } from 'react-router-dom'
 
-function home() {
+function Home() {
+    const navigate = useNavigate()
     return (
         <div className='home-page'>
             <img
@@ -18,15 +20,15 @@ function home() {
             </div>
             <div className='home-page-logo'>
                 <hr/>
-                <img src="/logo/logo_3.svg" alt='logo' width='98' height='98'/>
+                <img src="/logo/logo_5.svg" alt='logo' width='98' height='98'/>
                 <hr/>
             </div>
             <div className='home-page-btn-account'>
-                <Button size='medium'>Перейти в личный кабинет</Button>
+                <Button size='medium' onClick={()=>navigate("/constructor")}>Перейти в личный кабинет</Button>
             </div>
             </div>
         </div>
     )
 }
 
-export default home
+export default Home
