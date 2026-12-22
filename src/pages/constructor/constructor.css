@@ -1,0 +1,47 @@
+.constructor-page {
+
+}
+
+.constructor-content{
+    width: 100vw;
+    height: 80vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+.room-customization-panel {
+    width: 25vw;
+    height: 100%;
+    background-color: #EFE2D3;
+    border-radius: 16px;
+    color: #6A4633;
+    overflow: hidden;
+    overflow-y: scroll;
+}
+
+.room-customization-panel h3{
+    font-size: 2rem;
+    padding-top: 16px;
+    font-weight: normal;
+    font-style: normal;
+}
+
+.room-customization-panel hr{
+    width: 80%;
+    border: 1px solid #6A4633;
+}
+
+.personal-room {
+    border: 2px solid #EFE2D3;
+    width: 70vw;
+}
+
+.constructor-actions{
+    margin:8px 16px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+}

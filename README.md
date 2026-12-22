@@ -1,32 +1,48 @@
-# React + TypeScript + Vite
+# Книжная полка
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+«Книжная полка» — веб-приложение для создания собственной виртуальной библиотеки. Пользователь может оформить книжную комнату: выбрать шкафы, кресла, отделку, окна с разными пейзажами, освещение, растения и декор.
 
-Currently, two official plugins are available:
+Идея проекта — соединить личную коллекцию книг с пространством, которое отражает вкусы её владельца. Сейчас проект находится на этапе разработки интерфейса и конструктора комнаты.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Что есть в проекте
 
-## React Compiler
+- Начальный экран с переходом в конструктор.
+- Конструктор комнаты с холстом на базе Konva.
+- Каталог элементов интерьера: шкафы, кресла и диваны, стены, пол, окна, светильники, растения и декор.
+- Добавление объектов на холст, их перемещение, изменение размеров и удаление.
+- Передача собранной комнаты в личный кабинет для просмотра.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Личный кабинет и работа с книжной коллекцией ещё разрабатываются. Комната передаётся между страницами через состояние маршрута; постоянное хранение данных пока не подключено.
 
-## Expanding the Oxlint configuration
+## Скриншоты
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+### Начальный экран
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+Название проекта, короткое описание и кнопка перехода в конструктор.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+![Начальный экран приложения «Книжная полка»](docs/screenshots/home.png)
+
+### Конструктор комнаты
+
+Начальный вид конструктора: категории элементов интерьера слева, рабочий холст справа и кнопка сохранения комнаты.
+
+![Конструктор комнаты с панелью категорий и рабочим холстом](docs/screenshots/constructor.png)
+
+## Технологии
+
+- **React и TypeScript** — компоненты интерфейса и типы данных.
+- **Vite** — локальный сервер разработки и сборка приложения.
+- **React Router** — переходы между страницами.
+- **Konva и react-konva** — отрисовка комнаты и взаимодействие с объектами на холсте.
+- **CSS** — оформление страниц и компонентов.
+
+
+## Страницы приложения
+
+| Адрес | Страница |
+| --- | --- |
+| `/` | Начальный экран |
+| `/constructor` | Конструктор комнаты |
+| `/account` | Личный кабинет |
+
+Изображения мебели, отделки и декора находятся в `public/furniture`, компоненты интерфейса — в `src/components`, страницы — в `src/pages`.

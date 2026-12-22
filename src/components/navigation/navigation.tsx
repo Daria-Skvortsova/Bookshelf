@@ -5,7 +5,7 @@ function Navigation() {
     return (
         <div className='navigation-panel'>
             <div className='logo'>
-                <img src="/logo/logo_3_color.svg" alt='logo' width='98' height='98' />
+                <img src="/logo/logo_3_color.svg" alt='logo' width='75' height='75' />
                 <h3>Книжная полка</h3>
             </div>
             <div className='personal-account'>
