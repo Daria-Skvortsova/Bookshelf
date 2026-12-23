@@ -1,5 +1,5 @@
 import React from 'react'
-import type { RoomItem } from '../types/room'
+import type { RoomItem } from '../../types/room'
 import { Image } from 'react-konva'
 import useImage from 'use-image'
 
@@ -13,10 +13,17 @@ type RoomObjectProps = {
 function RoomObject({ item, canvasSize, onSelect, onChange }: RoomObjectProps) {
     const [image] = useImage(item.assetId)
     const wallHeight = canvasSize.height * 0.7
+    
 
     const layouts = {
         walls: {
             x: 0,
+            y: 0,
+            width: canvasSize.width,
+            height: wallHeight,
+        },
+        ceiling:{
+          x: 0,
             y: 0,
             width: canvasSize.width,
             height: wallHeight,

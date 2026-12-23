@@ -5,7 +5,7 @@ export type RoomItem = {
   y: number 
   width: number
   height: number
-  layer: 'walls' | 'floor' | 'furniture' | 'decor'
+  layer: 'walls' | 'floor' | 'ceiling' | 'furniture' | 'decor'
 }
 
 export type CategoryAsset = {
@@ -16,4 +16,10 @@ export type CategoryAsset = {
 export type CanvasSize = {
   width: number
   height: number
+}
+
+export type RoomAppearance = {
+  wallSrc: string
+  floorSrc:string
+  ceilingSrc:string
 }

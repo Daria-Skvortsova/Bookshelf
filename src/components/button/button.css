@@ -1,34 +1,48 @@
 .button {
-  background-color: #6A4633;
-  color: white;
-  font-size: 16px;
-  line-height: 24px;
-  border-radius: 6px;
-  border: none;
-  cursor: pointer;
-  padding: 10px 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 6px;
+    box-sizing: border-box;
+    border-radius: 0.375rem;
+    border: 1px solid transparent;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    cursor: pointer;
 }
 
 
 .button--small {
+    min-height: 2.25rem;
+    padding: 0 0.75rem;
     font-size: 0.875rem;
     line-height: 1.25rem;
-    padding: 0.375rem 0.75rem;
 }
 
 .button--medium {
+    min-height: 2.75rem;
+    padding: 0 1.25rem;
     font-size: 1rem;
     line-height: 1.5rem;
-    padding: 0.625rem 1.25rem;
 }
 
 .button--large {
+    min-height: 3rem;
+    padding: 0 1.5rem;
     font-size: 1.125rem;
     line-height: 1.5rem;
-    padding: 0.875rem 1.5rem;
 }
 
-
+.button--ordinary{
+    background-color: #6A4633;
+    color: white;
+}
+.button--secondary{
+    background-color: transparent;
+    border-color: #654836;
+    color: #654836;
+}
 
 .button:not(:disabled):hover {
     filter: brightness(0.94);

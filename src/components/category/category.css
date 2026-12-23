@@ -1,0 +1,34 @@
+.constructor-category {
+    width: 100%;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.constructor-category :hover {
+    cursor: pointer;
+}
+
+.constructor-category button {
+    width: 100%;
+    border: none;
+    background: transparent;
+    font-size: 1rem;
+    color: #35271F;
+    padding-left: 0.75rem;
+    box-sizing: border-box;
+    text-align: left;
+
+}
+
+.constructor-category:hover {
+    background-color: #EDE2D5;
+}
+
+.constructor-category[aria-expanded="true"] {
+    height: 2rem;
+    border-left: 2px solid #6A4633;
+
+}

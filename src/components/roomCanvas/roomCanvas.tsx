@@ -1,13 +1,15 @@
 import { useEffect, useRef, useState } from 'react'
 import { Stage, Rect, Layer, Transformer } from 'react-konva'
 import Konva from 'konva'
-import { type CanvasSize, type RoomItem } from '../../types/room'
-import RoomObject from '../roomObject'
+import { type CanvasSize, type RoomAppearance, type RoomItem } from '../../types/room'
+import RoomObject from '../roomObject/roomObject'
+import RoomBackground from '../roomBackground/roomBackground'
 
 type RoomCanvasProps = {
     items: RoomItem[]
     isDraggable: boolean
     originalSize?: CanvasSize | null
+    roomAppearance: RoomAppearance
     onSizeChange?: (size: CanvasSize) => void
     onAddItem: (assetId: string, x: number, y: number) => void
     onUpdateItem: (item: RoomItem) => void
@@ -15,12 +17,13 @@ type RoomCanvasProps = {
 }
 
 
-function RoomCanvas({ items, isDraggable, originalSize, onSizeChange, onAddItem, onUpdateItem, onDeleteItem }: RoomCanvasProps) {
+function RoomCanvas({ items, isDraggable, originalSize, roomAppearance, onSizeChange, onAddItem, onUpdateItem, onDeleteItem }: RoomCanvasProps) {
     const containerRef = useRef<HTMLDivElement>(null)
     const stageRef = useRef<Konva.Stage>(null)
     const [size, setSize] = useState({ width: 0, height: 0 })
     const [selectedId, setSelectedId] = useState<string | null>(null)
     const transformerRef = useRef<Konva.Transformer>(null)
+
 
     useEffect(() => {
         const node = selectedId
@@ -100,7 +103,6 @@ function RoomCanvas({ items, isDraggable, originalSize, onSizeChange, onAddItem,
                 const point = stage.getRelativePointerPosition()
                 if (!point) return
                 onAddItem(assetId, point.x, point.y)
-                console.log(assetId, point.x, point.y)
             }}
 
         >
@@ -114,8 +116,8 @@ function RoomCanvas({ items, isDraggable, originalSize, onSizeChange, onAddItem,
                 }}
             >
                 <Layer listening={false}>
-                    {renderItems('walls')}
-                    {renderItems('floor')}
+                    {sceneSize &&
+                    <RoomBackground canvasSize={sceneSize} roomAppearance={roomAppearance}></RoomBackground>}
                 </Layer>
                 <Layer listening={isDraggable}>
                     {renderItems('furniture')}

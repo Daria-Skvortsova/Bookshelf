@@ -1,0 +1,35 @@
+{
+  "target": "public/furniture/sideWall/11_olive_classic_panels.webp",
+  "source": "public/furniture/walls/11_olive_classic_panels.webp",
+  "method": "deterministic inverse homography with bilinear interpolation, implemented in Swift",
+  "size": [
+    1024,
+    1536
+  ],
+  "corners_normalized": [
+    [
+      0,
+      0.12
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      0.77
+    ]
+  ],
+  "verified_boundary_error_pixels": "less than 1",
+  "preview": "output/imagegen/room-projections/correction-11/room-preview.png",
+  "backup": "output/imagegen/room-projections/correction-11/before.webp",
+  "generator_attempts": [
+    "candidate.png",
+    "candidate2.png"
+  ],
+  "generator_attempts_used_in_final": false
+}
